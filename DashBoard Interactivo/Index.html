@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard Comercial Interactivo</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Filtros del dashboard">
+        <div class="brand-block">
+          <span class="brand-mark">BI</span>
+          <div>
+            <p class="eyebrow">Dashboard Online</p>
+            <h1>Ventas y Gestion Comercial</h1>
+          </div>
+        </div>
+
+        <div class="filter-actions">
+          <button class="primary-btn" id="refreshData" type="button" title="Volver a leer el archivo CSV">Actualizar CSV</button>
+          <button class="ghost-btn" id="clearFilters" type="button" title="Limpiar filtros activos">Limpiar filtros</button>
+        </div>
+
+        <label class="file-loader">
+          <span>Cargar CSV manual</span>
+          <input id="csvFileInput" type="file" accept=".csv,text/csv" />
+        </label>
+
+        <div class="filter-group">
+          <label for="searchInput">Busqueda</label>
+          <input id="searchInput" type="search" placeholder="Cliente, Producto, Vendedor..." />
+        </div>
+
+        <div class="filter-group">
+          <label for="periodFilter">Periodo</label>
+          <select id="periodFilter"></select>
+        </div>
+
+        <div class="filter-group">
+          <label for="regionFilter">Región</label>
+          <select id="regionFilter"></select>
+        </div>
+
+        <div class="filter-group">
+          <label for="segmentFilter">Segmento cliente</label>
+          <select id="segmentFilter"></select>
+        </div>
+
+        <div class="filter-group">
+          <label for="categoryFilter">Categoría</label>
+          <select id="categoryFilter"></select>
+        </div>
+
+        <div class="filter-group">
+          <label for="statusFilter">Estado</label>
+          <select id="statusFilter"></select>
+        </div>
+
+        <div class="filter-group">
+          <label for="sellerFilter">Vendedor</label>
+          <select id="sellerFilter"></select>
+        </div>
+      </aside>
+
+      <main class="dashboard">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">Toma de decisiones</p>
+            <h2>Resumen Ejecutivo Comercial</h2>
+          </div>
+          <div class="status-pill" id="dataStatus">Cargando datos...</div>
+        </header>
+
+        <section class="active-filters" id="activeFilters" aria-live="polite"></section>
+
+        <section class="kpi-grid" aria-label="Indicadores principales">
+          <article class="kpi-card accent-blue">
+            <span>Ingresos netos</span>
+            <strong id="kpiRevenue">$0</strong>
+            <small id="kpiRevenueNote">0 ventas</small>
+          </article>
+          <article class="kpi-card accent-green">
+            <span>Ticket promedio</span>
+            <strong id="kpiTicket">$0</strong>
+            <small id="kpiTicketNote">por venta</small>
+          </article>
+          <article class="kpi-card accent-gold">
+            <span>Unidades vendidas</span>
+            <strong id="kpiQuantity">0</strong>
+            <small id="kpiQuantityNote">productos/servicios</small>
+          </article>
+          <article class="kpi-card accent-red">
+            <span>Pendiente de cobro</span>
+            <strong id="kpiPending">$0</strong>
+            <small id="kpiPendingNote">0 operaciones</small>
+          </article>
+          <article class="kpi-card accent-violet">
+            <span>Descuento promedio</span>
+            <strong id="kpiDiscount">0%</strong>
+            <small id="kpiDiscountNote">sobre precio bruto</small>
+          </article>
+        </section>
+
+        <section class="visual-grid">
+          <article class="panel wide">
+            <div class="panel-header">
+              <div>
+                <h3>Ingresos netos por Mes</h3>
+                <p>Presiona una barra para filtrar el periodo.</p>
+              </div>
+            </div>
+            <div class="chart bar-chart" id="monthlyChart"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <div>
+                <h3>Mix por Categoría</h3>
+                <p>Selecciona un segmento para aislarlo.</p>
+              </div>
+            </div>
+            <div class="donut-wrap">
+              <svg id="categoryDonut" viewBox="0 0 220 220" role="img" aria-label="Distribucion por categoria"></svg>
+              <div class="legend" id="categoryLegend"></div>
+            </div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <div>
+                <h3>Ventas por región</h3>
+                <p>Comparativo de ingresos netos.</p>
+              </div>
+            </div>
+            <div class="chart horizontal-chart" id="regionChart"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <div>
+                <h3>Estado de ventas</h3>
+                <p>Control de pago y seguimiento.</p>
+              </div>
+            </div>
+            <div class="status-list" id="statusList"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <div>
+                <h3>Top vendedores</h3>
+                <p>Ranking por ingresos netos.</p>
+              </div>
+            </div>
+            <div class="ranking-list" id="sellerRanking"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-header">
+              <div>
+                <h3>Top productos</h3>
+                <p>Productos y servicios con mayor impacto.</p>
+              </div>
+            </div>
+            <div class="ranking-list" id="productRanking"></div>
+          </article>
+        </section>
+
+        <section class="panel table-panel">
+          <div class="panel-header table-tools">
+            <div>
+              <h3>Detalle de Ventas</h3>
+              <p id="tableSummary">Mostrando 0 registros.</p>
+            </div>
+            <select id="sortTable" aria-label="Ordenar tabla">
+              <option value="date-desc">Fecha reciente</option>
+              <option value="revenue-desc">Mayor ingreso</option>
+              <option value="revenue-asc">Menor ingreso</option>
+              <option value="client-asc">Cliente A-Z</option>
+            </select>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>Fecha</th>
+                  <th>Cliente</th>
+                  <th>Region</th>
+                  <th>Vendedor</th>
+                  <th>Categoria</th>
+                  <th>Producto</th>
+                  <th class="numeric">Cant.</th>
+                  <th class="numeric">Neto</th>
+                  <th>Estado</th>
+                </tr>
+              </thead>
+              <tbody id="salesTableBody"></tbody>
+            </table>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="js/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,121 @@
+ID Venta;Fecha;Año;Mes;Trimestre;Región;Sucursal;Vendedor;Cliente;Segmento Cliente;Categoría;Producto;Cantidad;Precio Unitario;Descuento %;Total Bruto;Total Neto;Método de Pago;Estado
+V-0001;24-03-2026;2026;marzo;T1;Norte;Antofagasta;Carlos Rojas;Capacita Chile;Empresa Pequeña;Servicios;Diseño eLearning;2;$ 405.000;10%;$ 810.000;$ 729.000;Orden de compra;Pagado
+V-0002;13-01-2026;2026;enero;T1;Norte;Antofagasta;Camila Vega;TecnoSur Ltda.;Persona Natural;Servicios;Configuración Moodle;1;$ 309.000;10%;$ 309.000;$ 278.100;Tarjeta débito;Pendiente
+V-0003;02-01-2026;2026;enero;T1;Norte;Iquique;Diego Herrera;Inversiones Pacífico;Empresa Pequeña;Capacitación;Curso IA para Todos;5;$ 90.000;12%;$ 450.000;$ 396.000;Orden de compra;Pagado
+V-0004;20-04-2026;2026;abril;T2;Centro;Rancagua;Camila Vega;Inversiones Pacífico;Empresa Grande;Capacitación;Curso Excel Básico;12;$ 45.000;0%;$ 540.000;$ 540.000;Tarjeta débito;Pagado
+V-0005;02-04-2026;2026;abril;T2;Norte;Antofagasta;Jorge Pérez;Empresa Horizonte;Empresa Pequeña;Servicios;Implementación LMS;3;$ 949.000;12%;$ 2.847.000;$ 2.505.360;Orden de compra;Pagado
+V-0006;24-03-2026;2026;marzo;T1;Centro;Santiago;Carlos Rojas;Digital Pro;Empresa Mediana;Capacitación;Curso IA para Todos;4;$ 100.000;10%;$ 400.000;$ 360.000;Tarjeta crédito;Pagado
+V-0007;19-02-2026;2026;febrero;T1;Centro;Rancagua;Ana Morales;TecnoSur Ltda.;Empresa Pequeña;Servicios;Configuración Moodle;2;$ 317.000;12%;$ 634.000;$ 557.920;Tarjeta débito;Pagado
+V-0008;10-01-2026;2026;enero;T1;Norte;Iquique;Felipe Muñoz;Servicios Norte;Empresa Grande;Servicios;Diseño eLearning;2;$ 441.000;5%;$ 882.000;$ 837.900;Tarjeta crédito;Pagado
+V-0009;14-03-2026;2026;marzo;T1;Sur;Temuco;Diego Herrera;TecnoSur Ltda.;Empresa Mediana;Servicios;Configuración Moodle;4;$ 329.000;5%;$ 1.316.000;$ 1.250.200;Orden de compra;Pagado
+V-0010;08-01-2026;2026;enero;T1;Norte;Antofagasta;Camila Vega;Digital Pro;Persona Natural;Servicios;Implementación LMS;4;$ 883.000;5%;$ 3.532.000;$ 3.355.400;Tarjeta débito;Facturado
+V-0011;22-04-2026;2026;abril;T2;Norte;Iquique;Carlos Rojas;Distribuidora Central;Persona Natural;Servicios;Soporte mensual;3;$ 193.000;3%;$ 579.000;$ 561.630;Tarjeta crédito;Pagado
+V-0012;04-04-2026;2026;abril;T2;Sur;Temuco;Jorge Pérez;Servicios Norte;Empresa Grande;Servicios;Implementación LMS;1;$ 929.000;3%;$ 929.000;$ 901.130;Tarjeta crédito;Pagado
+V-0013;11-04-2026;2026;abril;T2;Sur;Concepción;Valentina Soto;TecnoSur Ltda.;Empresa Pequeña;Servicios;Diseño eLearning;4;$ 388.000;3%;$ 1.552.000;$ 1.505.440;Tarjeta crédito;Facturado
+V-0014;12-01-2026;2026;enero;T1;Norte;Iquique;Felipe Muñoz;Mundo Office;Empresa Mediana;Capacitación;Curso Excel Básico;9;$ 48.000;0%;$ 432.000;$ 432.000;Tarjeta débito;Pagado
+V-0015;20-03-2026;2026;marzo;T1;Centro;Santiago;Diego Herrera;Retail Austral;Persona Natural;Servicios;Implementación LMS;3;$ 849.000;10%;$ 2.547.000;$ 2.292.300;Transferencia;Pagado
+V-0016;10-01-2026;2026;enero;T1;Centro;Santiago;Carlos Rojas;Global Servicios;Empresa Pequeña;Servicios;Configuración Moodle;2;$ 311.000;0%;$ 622.000;$ 622.000;Tarjeta crédito;Pagado
+V-0017;06-01-2026;2026;enero;T1;Centro;Santiago;María Fernández;Global Servicios;Persona Natural;Servicios;Implementación LMS;3;$ 895.000;0%;$ 2.685.000;$ 2.685.000;Tarjeta crédito;Pendiente
+V-0018;15-04-2026;2026;abril;T2;Centro;Santiago;Camila Vega;Retail Austral;Empresa Pequeña;Tecnología;Notebook Pro;11;$ 654.000;5%;$ 7.194.000;$ 6.834.300;Transferencia;Pagado
+V-0019;05-04-2026;2026;abril;T2;Centro;Santiago;Camila Vega;Servicios Norte;Empresa Grande;Tecnología;Monitor 24 pulgadas;4;$ 148.000;0%;$ 592.000;$ 592.000;Orden de compra;Pagado
+V-0020;11-01-2026;2026;enero;T1;Centro;Rancagua;Ana Morales;Inversiones Pacífico;Empresa Mediana;Tecnología;Notebook Pro;11;$ 727.000;12%;$ 7.997.000;$ 7.037.360;Tarjeta crédito;Pagado
+V-0021;04-03-2026;2026;marzo;T1;Norte;La Serena;Valentina Soto;Red Formación;Persona Natural;Tecnología;Monitor 24 pulgadas;7;$ 133.000;5%;$ 931.000;$ 884.450;Tarjeta débito;Pagado
+V-0022;05-04-2026;2026;abril;T2;Sur;Puerto Montt;Ana Morales;Digital Pro;Empresa Pequeña;Servicios;Consultoría IA;2;$ 622.000;0%;$ 1.244.000;$ 1.244.000;Tarjeta débito;Pagado
+V-0023;17-03-2026;2026;marzo;T1;Centro;Rancagua;María Fernández;Inversiones Pacífico;Empresa Pequeña;Servicios;Implementación LMS;1;$ 945.000;0%;$ 945.000;$ 945.000;Tarjeta crédito;Pagado
+V-0024;25-04-2026;2026;abril;T2;Sur;Concepción;Diego Herrera;Red Formación;Empresa Grande;Servicios;Configuración Moodle;1;$ 313.000;5%;$ 313.000;$ 297.350;Tarjeta crédito;Pendiente
+V-0025;11-02-2026;2026;febrero;T1;Norte;La Serena;Diego Herrera;Red Formación;Empresa Pequeña;Capacitación;Curso Excel Avanzado;11;$ 89.000;5%;$ 979.000;$ 930.050;Transferencia;Pagado
+V-0026;15-03-2026;2026;marzo;T1;Norte;Antofagasta;Carlos Rojas;Red Formación;Empresa Mediana;Servicios;Implementación LMS;3;$ 804.000;3%;$ 2.412.000;$ 2.339.640;Tarjeta débito;Pagado
+V-0027;27-02-2026;2026;febrero;T1;Sur;Puerto Montt;Valentina Soto;Red Formación;Empresa Pequeña;Capacitación;Curso Office 365;11;$ 76.000;10%;$ 836.000;$ 752.400;Tarjeta crédito;Pagado
+V-0028;25-04-2026;2026;abril;T2;Norte;Iquique;Diego Herrera;TecnoSur Ltda.;Empresa Grande;Servicios;Implementación LMS;3;$ 829.000;0%;$ 2.487.000;$ 2.487.000;Orden de compra;Pagado
+V-0029;20-04-2026;2026;abril;T2;Norte;Antofagasta;María Fernández;Capacita Chile;Empresa Grande;Servicios;Consultoría IA;3;$ 603.000;3%;$ 1.809.000;$ 1.754.730;Tarjeta crédito;Pendiente
+V-0030;13-03-2026;2026;marzo;T1;Sur;Temuco;María Fernández;Mundo Office;Empresa Pequeña;Servicios;Soporte mensual;1;$ 168.000;10%;$ 168.000;$ 151.200;Tarjeta débito;Pagado
+V-0031;20-01-2026;2026;enero;T1;Centro;Santiago;Ana Morales;Red Formación;Empresa Grande;Tecnología;Mouse inalámbrico;6;$ 19.000;12%;$ 114.000;$ 100.320;Tarjeta crédito;Pendiente
+V-0032;28-03-2026;2026;marzo;T1;Norte;La Serena;María Fernández;Mercado Local;Empresa Mediana;Servicios;Consultoría IA;2;$ 718.000;0%;$ 1.436.000;$ 1.436.000;Orden de compra;Pagado
+V-0033;06-04-2026;2026;abril;T2;Centro;Valparaíso;Carlos Rojas;Soluciones Omega;Empresa Pequeña;Servicios;Implementación LMS;3;$ 809.000;10%;$ 2.427.000;$ 2.184.300;Orden de compra;Pagado
+V-0034;16-04-2026;2026;abril;T2;Centro;Valparaíso;Camila Vega;EducaPlus;Empresa Grande;Capacitación;Curso Excel Avanzado;4;$ 78.000;0%;$ 312.000;$ 312.000;Transferencia;Facturado
+V-0035;06-02-2026;2026;febrero;T1;Centro;Rancagua;Valentina Soto;Servicios Norte;Empresa Grande;Servicios;Consultoría IA;3;$ 720.000;0%;$ 2.160.000;$ 2.160.000;Transferencia;Pagado
+V-0036;26-02-2026;2026;febrero;T1;Centro;Rancagua;Camila Vega;Red Formación;Empresa Mediana;Capacitación;Curso Power BI Inicial;10;$ 134.000;0%;$ 1.340.000;$ 1.340.000;Tarjeta débito;Pagado
+V-0037;26-02-2026;2026;febrero;T1;Norte;Iquique;Diego Herrera;Digital Pro;Empresa Grande;Servicios;Implementación LMS;3;$ 855.000;10%;$ 2.565.000;$ 2.308.500;Transferencia;Pendiente
+V-0038;09-02-2026;2026;febrero;T1;Sur;Temuco;María Fernández;TecnoSur Ltda.;Persona Natural;Servicios;Consultoría IA;3;$ 650.000;3%;$ 1.950.000;$ 1.891.500;Orden de compra;Pendiente
+V-0039;27-04-2026;2026;abril;T2;Norte;Iquique;Valentina Soto;Distribuidora Central;Empresa Mediana;Servicios;Diseño eLearning;4;$ 432.000;0%;$ 1.728.000;$ 1.728.000;Orden de compra;Pendiente
+V-0040;20-03-2026;2026;marzo;T1;Sur;Temuco;Felipe Muñoz;Mercado Local;Empresa Mediana;Capacitación;Curso Power BI Inicial;8;$ 126.000;8%;$ 1.008.000;$ 927.360;Transferencia;Pagado
+V-0041;27-03-2026;2026;marzo;T1;Sur;Puerto Montt;Jorge Pérez;Servicios Norte;Empresa Pequeña;Capacitación;Curso Excel Básico;4;$ 47.000;0%;$ 188.000;$ 188.000;Transferencia;Pagado
+V-0042;03-03-2026;2026;marzo;T1;Sur;Concepción;Camila Vega;Retail Austral;Persona Natural;Capacitación;Curso Power BI Inicial;11;$ 124.000;10%;$ 1.364.000;$ 1.227.600;Tarjeta crédito;Pagado
+V-0043;31-03-2026;2026;marzo;T1;Norte;Antofagasta;Felipe Muñoz;Comercial Andes;Empresa Mediana;Capacitación;Curso Excel Avanzado;3;$ 91.000;10%;$ 273.000;$ 245.700;Transferencia;Pagado
+V-0044;14-04-2026;2026;abril;T2;Centro;Rancagua;Camila Vega;Empresa Horizonte;Persona Natural;Servicios;Configuración Moodle;3;$ 333.000;5%;$ 999.000;$ 949.050;Tarjeta crédito;Pendiente
+V-0045;03-03-2026;2026;marzo;T1;Centro;Valparaíso;Valentina Soto;Retail Austral;Empresa Pequeña;Tecnología;Mouse inalámbrico;9;$ 18.000;0%;$ 162.000;$ 162.000;Tarjeta débito;Pagado
+V-0046;13-02-2026;2026;febrero;T1;Centro;Rancagua;María Fernández;Global Servicios;Empresa Mediana;Tecnología;Monitor 24 pulgadas;3;$ 140.000;10%;$ 420.000;$ 378.000;Transferencia;Pagado
+V-0047;13-02-2026;2026;febrero;T1;Sur;Temuco;Ana Morales;Empresa Horizonte;Persona Natural;Capacitación;Curso Excel Básico;4;$ 48.000;5%;$ 192.000;$ 182.400;Orden de compra;Pagado
+V-0048;16-02-2026;2026;febrero;T1;Centro;Valparaíso;Jorge Pérez;Retail Austral;Empresa Mediana;Capacitación;Curso Office 365;12;$ 80.000;12%;$ 960.000;$ 844.800;Tarjeta débito;Pagado
+V-0049;05-01-2026;2026;enero;T1;Centro;Valparaíso;Ana Morales;Red Formación;Persona Natural;Servicios;Consultoría IA;2;$ 707.000;0%;$ 1.414.000;$ 1.414.000;Transferencia;Pagado
+V-0050;25-02-2026;2026;febrero;T1;Norte;La Serena;Felipe Muñoz;EducaPlus;Empresa Grande;Tecnología;Notebook Pro;5;$ 647.000;0%;$ 3.235.000;$ 3.235.000;Orden de compra;Pagado
+V-0051;18-04-2026;2026;abril;T2;Centro;Valparaíso;Diego Herrera;TecnoSur Ltda.;Empresa Pequeña;Tecnología;Teclado ergonómico;1;$ 34.000;0%;$ 34.000;$ 34.000;Transferencia;Pendiente
+V-0052;02-02-2026;2026;febrero;T1;Norte;Antofagasta;Carlos Rojas;Digital Pro;Empresa Mediana;Servicios;Implementación LMS;2;$ 803.000;10%;$ 1.606.000;$ 1.445.400;Orden de compra;Pendiente
+V-0053;10-04-2026;2026;abril;T2;Centro;Santiago;Valentina Soto;Inversiones Pacífico;Empresa Pequeña;Servicios;Configuración Moodle;1;$ 322.000;0%;$ 322.000;$ 322.000;Tarjeta débito;Pagado
+V-0054;19-02-2026;2026;febrero;T1;Centro;Rancagua;Jorge Pérez;Inversiones Pacífico;Empresa Grande;Tecnología;Notebook Pro;10;$ 687.000;10%;$ 6.870.000;$ 6.183.000;Transferencia;Pendiente
+V-0055;15-03-2026;2026;marzo;T1;Norte;La Serena;Diego Herrera;Comercial Andes;Persona Natural;Servicios;Consultoría IA;3;$ 606.000;10%;$ 1.818.000;$ 1.636.200;Orden de compra;Pagado
+V-0056;17-02-2026;2026;febrero;T1;Sur;Temuco;Valentina Soto;Digital Pro;Persona Natural;Servicios;Implementación LMS;4;$ 811.000;8%;$ 3.244.000;$ 2.984.480;Orden de compra;Pagado
+V-0057;05-04-2026;2026;abril;T2;Sur;Temuco;Jorge Pérez;Mercado Local;Persona Natural;Capacitación;Curso Excel Avanzado;2;$ 82.000;5%;$ 164.000;$ 155.800;Orden de compra;Pagado
+V-0058;06-03-2026;2026;marzo;T1;Centro;Santiago;Valentina Soto;Red Formación;Empresa Grande;Capacitación;Curso Excel Avanzado;6;$ 91.000;3%;$ 546.000;$ 529.620;Transferencia;Pagado
+V-0059;26-01-2026;2026;enero;T1;Norte;Antofagasta;Felipe Muñoz;Capacita Chile;Persona Natural;Servicios;Consultoría IA;4;$ 670.000;0%;$ 2.680.000;$ 2.680.000;Orden de compra;Pendiente
+V-0060;13-01-2026;2026;enero;T1;Centro;Santiago;Felipe Muñoz;Mundo Office;Empresa Grande;Capacitación;Curso Excel Avanzado;5;$ 89.000;3%;$ 445.000;$ 431.650;Orden de compra;Facturado
+V-0061;13-03-2026;2026;marzo;T1;Centro;Valparaíso;Carlos Rojas;Global Servicios;Empresa Mediana;Servicios;Consultoría IA;3;$ 637.000;0%;$ 1.911.000;$ 1.911.000;Tarjeta débito;Pagado
+V-0062;11-03-2026;2026;marzo;T1;Sur;Concepción;Valentina Soto;Inversiones Pacífico;Empresa Mediana;Tecnología;Monitor 24 pulgadas;12;$ 147.000;10%;$ 1.764.000;$ 1.587.600;Tarjeta débito;Pagado
+V-0063;24-01-2026;2026;enero;T1;Centro;Santiago;Valentina Soto;Global Servicios;Empresa Mediana;Servicios;Configuración Moodle;2;$ 292.000;0%;$ 584.000;$ 584.000;Orden de compra;Pagado
+V-0064;03-01-2026;2026;enero;T1;Sur;Temuco;Valentina Soto;Empresa Horizonte;Persona Natural;Capacitación;Curso Power BI Inicial;8;$ 118.000;0%;$ 944.000;$ 944.000;Transferencia;Pendiente
+V-0065;22-02-2026;2026;febrero;T1;Centro;Santiago;Valentina Soto;Inversiones Pacífico;Empresa Mediana;Servicios;Soporte mensual;2;$ 170.000;8%;$ 340.000;$ 312.800;Transferencia;Pagado
+V-0066;24-02-2026;2026;febrero;T1;Sur;Puerto Montt;Valentina Soto;Empresa Horizonte;Persona Natural;Servicios;Implementación LMS;4;$ 858.000;5%;$ 3.432.000;$ 3.260.400;Tarjeta débito;Pagado
+V-0067;09-01-2026;2026;enero;T1;Sur;Puerto Montt;Carlos Rojas;Servicios Norte;Empresa Mediana;Tecnología;Monitor 24 pulgadas;11;$ 139.000;10%;$ 1.529.000;$ 1.376.100;Tarjeta crédito;Pagado
+V-0068;22-01-2026;2026;enero;T1;Norte;La Serena;Valentina Soto;Global Servicios;Empresa Grande;Capacitación;Curso Office 365;8;$ 73.000;0%;$ 584.000;$ 584.000;Orden de compra;Pagado
+V-0069;31-01-2026;2026;enero;T1;Centro;Rancagua;María Fernández;Red Formación;Empresa Grande;Servicios;Implementación LMS;4;$ 801.000;0%;$ 3.204.000;$ 3.204.000;Tarjeta crédito;Pagado
+V-0070;23-01-2026;2026;enero;T1;Centro;Rancagua;Valentina Soto;Global Servicios;Persona Natural;Servicios;Configuración Moodle;3;$ 302.000;5%;$ 906.000;$ 860.700;Tarjeta débito;Pagado
+V-0071;06-03-2026;2026;marzo;T1;Centro;Santiago;Valentina Soto;Comercial Andes;Empresa Pequeña;Servicios;Soporte mensual;4;$ 192.000;8%;$ 768.000;$ 706.560;Tarjeta crédito;Facturado
+V-0072;19-04-2026;2026;abril;T2;Sur;Puerto Montt;María Fernández;Retail Austral;Persona Natural;Tecnología;Mouse inalámbrico;10;$ 16.000;12%;$ 160.000;$ 140.800;Tarjeta débito;Pagado
+V-0073;17-03-2026;2026;marzo;T1;Centro;Rancagua;Diego Herrera;Capacita Chile;Empresa Pequeña;Capacitación;Curso Excel Básico;8;$ 44.000;3%;$ 352.000;$ 341.440;Tarjeta crédito;Pagado
+V-0074;31-03-2026;2026;marzo;T1;Centro;Valparaíso;Valentina Soto;EducaPlus;Empresa Pequeña;Servicios;Consultoría IA;1;$ 657.000;3%;$ 657.000;$ 637.290;Orden de compra;Facturado
+V-0075;17-04-2026;2026;abril;T2;Norte;Iquique;Diego Herrera;Digital Pro;Persona Natural;Servicios;Consultoría IA;4;$ 605.000;8%;$ 2.420.000;$ 2.226.400;Orden de compra;Pendiente
+V-0076;28-01-2026;2026;enero;T1;Centro;Rancagua;Carlos Rojas;Comercial Andes;Empresa Mediana;Tecnología;Mouse inalámbrico;8;$ 19.000;5%;$ 152.000;$ 144.400;Tarjeta crédito;Pagado
+V-0077;03-01-2026;2026;enero;T1;Sur;Temuco;María Fernández;Retail Austral;Empresa Grande;Tecnología;Monitor 24 pulgadas;2;$ 146.000;0%;$ 292.000;$ 292.000;Tarjeta débito;Pagado
+V-0078;04-03-2026;2026;marzo;T1;Centro;Santiago;María Fernández;Empresa Horizonte;Empresa Pequeña;Capacitación;Curso Office 365;3;$ 74.000;8%;$ 222.000;$ 204.240;Tarjeta débito;Pendiente
+V-0079;21-04-2026;2026;abril;T2;Centro;Valparaíso;Felipe Muñoz;Empresa Horizonte;Empresa Mediana;Servicios;Diseño eLearning;1;$ 410.000;3%;$ 410.000;$ 397.700;Orden de compra;Pagado
+V-0080;15-02-2026;2026;febrero;T1;Centro;Rancagua;Jorge Pérez;Global Servicios;Empresa Mediana;Servicios;Consultoría IA;4;$ 719.000;12%;$ 2.876.000;$ 2.530.880;Orden de compra;Pagado
+V-0081;11-04-2026;2026;abril;T2;Centro;Santiago;Camila Vega;Capacita Chile;Empresa Mediana;Capacitación;Curso Power BI Inicial;12;$ 132.000;5%;$ 1.584.000;$ 1.504.800;Orden de compra;Facturado
+V-0082;18-01-2026;2026;enero;T1;Sur;Puerto Montt;Ana Morales;Global Servicios;Empresa Mediana;Capacitación;Curso Excel Básico;8;$ 42.000;5%;$ 336.000;$ 319.200;Orden de compra;Facturado
+V-0083;21-01-2026;2026;enero;T1;Norte;La Serena;Carlos Rojas;Empresa Horizonte;Empresa Grande;Capacitación;Curso IA para Todos;10;$ 100.000;10%;$ 1.000.000;$ 900.000;Orden de compra;Facturado
+V-0084;23-03-2026;2026;marzo;T1;Sur;Temuco;Valentina Soto;TecnoSur Ltda.;Empresa Pequeña;Servicios;Soporte mensual;1;$ 174.000;10%;$ 174.000;$ 156.600;Orden de compra;Facturado
+V-0085;09-04-2026;2026;abril;T2;Sur;Puerto Montt;Ana Morales;EducaPlus;Empresa Pequeña;Tecnología;Teclado ergonómico;3;$ 33.000;0%;$ 99.000;$ 99.000;Tarjeta débito;Pagado
+V-0086;26-02-2026;2026;febrero;T1;Norte;Antofagasta;Camila Vega;Digital Pro;Empresa Mediana;Servicios;Consultoría IA;2;$ 620.000;0%;$ 1.240.000;$ 1.240.000;Orden de compra;Facturado
+V-0087;20-01-2026;2026;enero;T1;Norte;La Serena;Felipe Muñoz;Red Formación;Empresa Grande;Servicios;Diseño eLearning;4;$ 407.000;0%;$ 1.628.000;$ 1.628.000;Tarjeta crédito;Pagado
+V-0088;15-02-2026;2026;febrero;T1;Sur;Temuco;Jorge Pérez;Soluciones Omega;Persona Natural;Servicios;Consultoría IA;3;$ 657.000;3%;$ 1.971.000;$ 1.911.870;Transferencia;Pagado
+V-0089;16-03-2026;2026;marzo;T1;Centro;Rancagua;Camila Vega;Distribuidora Central;Empresa Pequeña;Capacitación;Curso IA para Todos;1;$ 105.000;10%;$ 105.000;$ 94.500;Transferencia;Facturado
+V-0090;07-04-2026;2026;abril;T2;Centro;Valparaíso;Valentina Soto;Capacita Chile;Empresa Mediana;Tecnología;Tablet 10 pulgadas;6;$ 202.000;0%;$ 1.212.000;$ 1.212.000;Transferencia;Facturado
+V-0091;25-03-2026;2026;marzo;T1;Norte;La Serena;Carlos Rojas;Red Formación;Empresa Grande;Capacitación;Curso Excel Básico;10;$ 44.000;0%;$ 440.000;$ 440.000;Tarjeta débito;Pendiente
+V-0092;24-01-2026;2026;enero;T1;Norte;Antofagasta;Felipe Muñoz;Mercado Local;Empresa Grande;Servicios;Diseño eLearning;3;$ 456.000;3%;$ 1.368.000;$ 1.326.960;Tarjeta débito;Pendiente
+V-0093;02-03-2026;2026;marzo;T1;Norte;Antofagasta;Camila Vega;Comercial Andes;Empresa Grande;Tecnología;Teclado ergonómico;9;$ 31.000;12%;$ 279.000;$ 245.520;Transferencia;Pagado
+V-0094;29-03-2026;2026;marzo;T1;Sur;Puerto Montt;Carlos Rojas;Capacita Chile;Empresa Mediana;Capacitación;Curso Office 365;7;$ 81.000;3%;$ 567.000;$ 549.990;Orden de compra;Pagado
+V-0095;25-04-2026;2026;abril;T2;Sur;Temuco;Valentina Soto;Capacita Chile;Persona Natural;Servicios;Implementación LMS;1;$ 890.000;5%;$ 890.000;$ 845.500;Transferencia;Pagado
+V-0096;06-01-2026;2026;enero;T1;Centro;Valparaíso;Camila Vega;Retail Austral;Empresa Grande;Tecnología;Notebook Pro;4;$ 713.000;0%;$ 2.852.000;$ 2.852.000;Orden de compra;Pagado
+V-0097;05-04-2026;2026;abril;T2;Norte;La Serena;Ana Morales;Global Servicios;Empresa Grande;Servicios;Soporte mensual;4;$ 187.000;3%;$ 748.000;$ 725.560;Tarjeta crédito;Pagado
+V-0098;01-02-2026;2026;febrero;T1;Centro;Santiago;Jorge Pérez;Inversiones Pacífico;Persona Natural;Servicios;Diseño eLearning;3;$ 391.000;3%;$ 1.173.000;$ 1.137.810;Transferencia;Pendiente
+V-0099;25-03-2026;2026;marzo;T1;Sur;Puerto Montt;Jorge Pérez;Inversiones Pacífico;Empresa Mediana;Tecnología;Notebook Pro;6;$ 629.000;0%;$ 3.774.000;$ 3.774.000;Tarjeta crédito;Pendiente
+V-0100;31-01-2026;2026;enero;T1;Centro;Santiago;María Fernández;Mundo Office;Empresa Grande;Servicios;Soporte mensual;3;$ 196.000;0%;$ 588.000;$ 588.000;Tarjeta crédito;Pagado
+V-0101;22-04-2026;2026;abril;T2;Norte;Antofagasta;María Fernández;Distribuidora Central;Empresa Pequeña;Tecnología;Mouse inalámbrico;4;$ 18.000;0%;$ 72.000;$ 72.000;Tarjeta crédito;Pendiente
+V-0102;10-03-2026;2026;marzo;T1;Norte;Iquique;Carlos Rojas;Retail Austral;Empresa Mediana;Tecnología;Teclado ergonómico;8;$ 34.000;8%;$ 272.000;$ 250.240;Transferencia;Pendiente
+V-0103;22-04-2026;2026;abril;T2;Sur;Puerto Montt;Felipe Muñoz;Empresa Horizonte;Persona Natural;Capacitación;Curso Power BI Inicial;11;$ 133.000;0%;$ 1.463.000;$ 1.463.000;Orden de compra;Pendiente
+V-0104;05-03-2026;2026;marzo;T1;Sur;Temuco;María Fernández;Distribuidora Central;Empresa Grande;Tecnología;Notebook Pro;6;$ 677.000;0%;$ 4.062.000;$ 4.062.000;Orden de compra;Facturado
+V-0105;10-03-2026;2026;marzo;T1;Centro;Valparaíso;Carlos Rojas;Empresa Horizonte;Empresa Mediana;Servicios;Configuración Moodle;4;$ 281.000;10%;$ 1.124.000;$ 1.011.600;Orden de compra;Pagado
+V-0106;31-01-2026;2026;enero;T1;Centro;Valparaíso;Camila Vega;EducaPlus;Empresa Grande;Capacitación;Curso Power BI Inicial;7;$ 127.000;3%;$ 889.000;$ 862.330;Tarjeta débito;Facturado
+V-0107;30-03-2026;2026;marzo;T1;Centro;Santiago;Diego Herrera;Mercado Local;Empresa Mediana;Tecnología;Notebook Pro;2;$ 654.000;10%;$ 1.308.000;$ 1.177.200;Transferencia;Pagado
+V-0108;14-03-2026;2026;marzo;T1;Sur;Temuco;Camila Vega;Empresa Horizonte;Empresa Pequeña;Servicios;Soporte mensual;4;$ 178.000;10%;$ 712.000;$ 640.800;Tarjeta débito;Pagado
+V-0109;16-02-2026;2026;febrero;T1;Norte;Iquique;Carlos Rojas;EducaPlus;Empresa Grande;Servicios;Implementación LMS;2;$ 893.000;0%;$ 1.786.000;$ 1.786.000;Transferencia;Pendiente
+V-0110;16-03-2026;2026;marzo;T1;Norte;La Serena;Valentina Soto;Comercial Andes;Empresa Mediana;Servicios;Configuración Moodle;1;$ 312.000;10%;$ 312.000;$ 280.800;Tarjeta débito;Pendiente
+V-0111;10-02-2026;2026;febrero;T1;Centro;Valparaíso;Carlos Rojas;Servicios Norte;Empresa Pequeña;Tecnología;Monitor 24 pulgadas;3;$ 149.000;5%;$ 447.000;$ 424.650;Transferencia;Pendiente
+V-0112;29-01-2026;2026;enero;T1;Centro;Valparaíso;Diego Herrera;Mercado Local;Empresa Pequeña;Capacitación;Curso IA para Todos;3;$ 94.000;10%;$ 282.000;$ 253.800;Transferencia;Pagado
+V-0113;08-04-2026;2026;abril;T2;Sur;Concepción;Felipe Muñoz;Digital Pro;Persona Natural;Servicios;Soporte mensual;3;$ 181.000;5%;$ 543.000;$ 515.850;Orden de compra;Pagado
+V-0114;08-04-2026;2026;abril;T2;Sur;Concepción;Felipe Muñoz;Mundo Office;Empresa Grande;Capacitación;Curso Power BI Inicial;2;$ 117.000;10%;$ 234.000;$ 210.600;Transferencia;Pagado
+V-0115;19-03-2026;2026;marzo;T1;Norte;Antofagasta;Valentina Soto;Distribuidora Central;Empresa Grande;Tecnología;Mouse inalámbrico;4;$ 19.000;12%;$ 76.000;$ 66.880;Transferencia;Pagado
+V-0116;07-04-2026;2026;abril;T2;Centro;Santiago;Diego Herrera;Inversiones Pacífico;Persona Natural;Tecnología;Teclado ergonómico;9;$ 33.000;8%;$ 297.000;$ 273.240;Transferencia;Pagado
+V-0117;01-03-2026;2026;marzo;T1;Norte;La Serena;Valentina Soto;Inversiones Pacífico;Persona Natural;Servicios;Consultoría IA;4;$ 690.000;5%;$ 2.760.000;$ 2.622.000;Transferencia;Facturado
+V-0118;23-01-2026;2026;enero;T1;Sur;Temuco;Jorge Pérez;Soluciones Omega;Persona Natural;Servicios;Diseño eLearning;1;$ 423.000;0%;$ 423.000;$ 423.000;Transferencia;Pagado
+V-0119;10-02-2026;2026;febrero;T1;Sur;Temuco;Carlos Rojas;Mundo Office;Empresa Mediana;Tecnología;Mouse inalámbrico;3;$ 16.000;10%;$ 48.000;$ 43.200;Tarjeta débito;Pagado
+V-0120;16-04-2026;2026;abril;T2;Sur;Concepción;María Fernández;Mercado Local;Empresa Pequeña;Tecnología;Notebook Pro;3;$ 631.000;0%;$ 1.893.000;$ 1.893.000;Tarjeta crédito;Facturado
